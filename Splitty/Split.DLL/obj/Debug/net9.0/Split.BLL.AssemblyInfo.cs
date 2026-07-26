@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Split.BLL")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f9c1f001f5c17ce2716a6c14c42bc685f120cdc8")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+35b325b5f9a0502c2470bf7456bab80eb14a821b")]
 [assembly: System.Reflection.AssemblyProductAttribute("Split.BLL")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Split.BLL")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
