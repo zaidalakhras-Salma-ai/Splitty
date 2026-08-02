@@ -121,6 +121,7 @@
                                 <th>Description</th>
                                 <th>Paid By</th>
                                 <th>Amount</th>
+                                <th class="text-end">Details</th>
                             </tr>
                         </thead>
                         <tbody>
@@ -132,6 +133,11 @@
                                     <td class="fw-bold">@expense.Name</td>
                                     <td>@payerName</td>
                                     <td class="text-danger fw-bold">$@expense.Amount.ToString("0.00")</td>
+                                    <td class="text-end">
+                                        <button class="btn btn-sm btn-outline-primary rounded-pill px-3" data-bs-toggle="modal" data-bs-target="#expenseDetailsModal-@expense.Id">
+                                            Details
+                                        </button>
+                                    </td>
                                 </tr>
                             }
                         </tbody>
@@ -175,6 +181,69 @@
         }
     </div>
 </div>
+
+<!-- EXPENSE DETAILS MODALS -->
+@if (Model.Expense != null)
+{
+    foreach (var expense in Model.Expense)
+    {
+        var payerName = Model.Members.FirstOrDefault(m => m.Id == expense.MemberId)?.Name ?? "Unknown";
+
+        <div class="modal fade" id="expenseDetailsModal-@expense.Id" tabindex="-1" aria-hidden="true" style="background: rgba(0,0,0,0.5);">
+            <div class="modal-dialog modal-dialog-centered">
+                <div class="modal-content border-0 rounded-4 shadow-lg">
+
+                    <div class="modal-header bg-primary text-white border-0 px-4 pt-4">
+                        <h5 class="modal-title fw-bold">Expense Details</h5>
+                        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                    </div>
+
+                    <div class="modal-body p-4">
+                        <div class="d-flex justify-content-between align-items-center mb-3">
+                            <h4 class="fw-bold mb-0">@expense.Name</h4>
+                            <span class="badge bg-danger rounded-pill fs-6 px-3 py-2">$@expense.Amount.ToString("0.00")</span>
+                        </div>
+
+                        <p class="text-muted mb-4">
+                            Paid by <strong class="text-dark">@payerName</strong> for the whole group.
+                        </p>
+
+                        <h6 class="fw-bold mb-2">Who owes what</h6>
+                        @if (expense.Shares == null || !expense.Shares.Any())
+                        {
+                            <p class="text-muted mb-0">No share breakdown recorded for this expense.</p>
+                        }
+                        else
+                        {
+                            <ul class="list-group list-group-flush rounded border">
+                                @foreach (var share in expense.Shares)
+                                {
+                                    var shareMemberName = Model.Members.FirstOrDefault(m => m.Id == share.MemberId)?.Name ?? "Unknown";
+
+                                    <li class="list-group-item d-flex justify-content-between align-items-center bg-white p-3">
+                                        <span class="fw-semibold">
+                                            @shareMemberName
+                                            @if (share.MemberId == expense.MemberId)
+                                            {
+                                                <span class="badge bg-success-subtle text-success ms-2">Payer</span>
+                                            }
+                                        </span>
+                                        <span class="fw-bold text-danger">$@share.OwnedAmount.ToString("0.00")</span>
+                                    </li>
+                                }
+                            </ul>
+                        }
+                    </div>
+
+                    <div class="modal-footer border-0 p-4 bg-light rounded-bottom-4">
+                        <button type="button" class="btn btn-secondary rounded-pill px-4" data-bs-dismiss="modal">Close</button>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    }
+}
 
 <!-- ADD EXPENSE MODAL -->
 <div class="modal fade" id="addExpenseModal" tabindex="-1" aria-hidden="true" style="background: rgba(0,0,0,0.5);">
