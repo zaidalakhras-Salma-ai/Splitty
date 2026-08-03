@@ -3,28 +3,32 @@
   "WorkspaceRootPath": "C:\\Users\\Administrator\\Desktop\\Spillty\\Splitty\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{407F7F9D-C536-40FE-9E3C-8FF31563FAAA}|Split.DLL\\Split.BLL.csproj|c:\\users\\administrator\\desktop\\spillty\\splitty\\split.dll\\interfaces\\itripservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{407F7F9D-C536-40FE-9E3C-8FF31563FAAA}|Split.DLL\\Split.BLL.csproj|solutionrelative:split.dll\\interfaces\\itripservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Administrator\\Desktop\\Spillty\\Splitty\\Split.DAL\\Migrations\\20260803083839_linkReciptImageToExpense.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Split.DAL\\Migrations\\20260803083839_linkReciptImageToExpense.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{1F63162D-7731-4DF3-AF8F-2B4B333B3927}|Splitty\\Splitty.csproj|c:\\users\\administrator\\desktop\\spillty\\splitty\\splitty\\wwwroot\\js\\trip-details.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
-      "RelativeMoniker": "D:0:0:{1F63162D-7731-4DF3-AF8F-2B4B333B3927}|Splitty\\Splitty.csproj|solutionrelative:splitty\\wwwroot\\js\\trip-details.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{1F63162D-7731-4DF3-AF8F-2B4B333B3927}|Splitty\\Splitty.csproj|c:\\users\\administrator\\desktop\\spillty\\splitty\\splitty\\views\\trip\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{1F63162D-7731-4DF3-AF8F-2B4B333B3927}|Splitty\\Splitty.csproj|solutionrelative:splitty\\views\\trip\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{1F63162D-7731-4DF3-AF8F-2B4B333B3927}|Splitty\\Splitty.csproj|c:\\users\\administrator\\desktop\\spillty\\splitty\\splitty\\views\\trip\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{1F63162D-7731-4DF3-AF8F-2B4B333B3927}|Splitty\\Splitty.csproj|solutionrelative:splitty\\views\\trip\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{407F7F9D-C536-40FE-9E3C-8FF31563FAAA}|Split.DLL\\Split.BLL.csproj|c:\\users\\administrator\\desktop\\spillty\\splitty\\split.dll\\services\\tripservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{407F7F9D-C536-40FE-9E3C-8FF31563FAAA}|Split.DLL\\Split.BLL.csproj|solutionrelative:split.dll\\services\\tripservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{1F63162D-7731-4DF3-AF8F-2B4B333B3927}|Splitty\\Splitty.csproj|c:\\users\\administrator\\desktop\\spillty\\splitty\\splitty\\controllers\\tripcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{1F63162D-7731-4DF3-AF8F-2B4B333B3927}|Splitty\\Splitty.csproj|solutionrelative:splitty\\controllers\\tripcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{407F7F9D-C536-40FE-9E3C-8FF31563FAAA}|Split.DLL\\Split.BLL.csproj|c:\\users\\administrator\\desktop\\spillty\\splitty\\split.dll\\services\\tripservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{407F7F9D-C536-40FE-9E3C-8FF31563FAAA}|Split.DLL\\Split.BLL.csproj|solutionrelative:split.dll\\services\\tripservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{1F63162D-7731-4DF3-AF8F-2B4B333B3927}|Splitty\\Splitty.csproj|c:\\users\\administrator\\desktop\\spillty\\splitty\\splitty\\views\\trip\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1F63162D-7731-4DF3-AF8F-2B4B333B3927}|Splitty\\Splitty.csproj|solutionrelative:splitty\\views\\trip\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C09EA1DA-3E9B-45C4-BBCA-04DA64345720}|Split.Core\\Split.Core.csproj|c:\\users\\administrator\\desktop\\spillty\\splitty\\split.core\\entities\\expenses.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C09EA1DA-3E9B-45C4-BBCA-04DA64345720}|Split.Core\\Split.Core.csproj|solutionrelative:split.core\\entities\\expenses.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C09EA1DA-3E9B-45C4-BBCA-04DA64345720}|Split.Core\\Split.Core.csproj|c:\\users\\administrator\\desktop\\spillty\\splitty\\split.core\\entities\\reciptimage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C09EA1DA-3E9B-45C4-BBCA-04DA64345720}|Split.Core\\Split.Core.csproj|solutionrelative:split.core\\entities\\reciptimage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{407F7F9D-C536-40FE-9E3C-8FF31563FAAA}|Split.DLL\\Split.BLL.csproj|c:\\users\\administrator\\desktop\\spillty\\splitty\\split.dll\\interfaces\\itripservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{407F7F9D-C536-40FE-9E3C-8FF31563FAAA}|Split.DLL\\Split.BLL.csproj|solutionrelative:split.dll\\interfaces\\itripservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{8A633DB5-36F8-4A2D-982F-4E125A63AB34}|Split.DAL\\Split.DAL.csproj|c:\\users\\administrator\\desktop\\spillty\\splitty\\split.dal\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -35,8 +39,12 @@
       "RelativeMoniker": "D:0:0:{C09EA1DA-3E9B-45C4-BBCA-04DA64345720}|Split.Core\\Split.Core.csproj|solutionrelative:split.core\\entities\\trip.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{C09EA1DA-3E9B-45C4-BBCA-04DA64345720}|Split.Core\\Split.Core.csproj|c:\\users\\administrator\\desktop\\spillty\\splitty\\split.core\\entities\\reciptimage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C09EA1DA-3E9B-45C4-BBCA-04DA64345720}|Split.Core\\Split.Core.csproj|solutionrelative:split.core\\entities\\reciptimage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{1F63162D-7731-4DF3-AF8F-2B4B333B3927}|Splitty\\Splitty.csproj|c:\\users\\administrator\\desktop\\spillty\\splitty\\splitty\\wwwroot\\js\\trip-details.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{1F63162D-7731-4DF3-AF8F-2B4B333B3927}|Splitty\\Splitty.csproj|solutionrelative:splitty\\wwwroot\\js\\trip-details.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F63162D-7731-4DF3-AF8F-2B4B333B3927}|Splitty\\Splitty.csproj|c:\\users\\administrator\\desktop\\spillty\\splitty\\splitty\\views\\trip\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1F63162D-7731-4DF3-AF8F-2B4B333B3927}|Splitty\\Splitty.csproj|solutionrelative:splitty\\views\\trip\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{1F63162D-7731-4DF3-AF8F-2B4B333B3927}|Splitty\\Splitty.csproj|c:\\users\\administrator\\desktop\\spillty\\splitty\\splitty\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
@@ -65,10 +73,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{C09EA1DA-3E9B-45C4-BBCA-04DA64345720}|Split.Core\\Split.Core.csproj|c:\\users\\administrator\\desktop\\spillty\\splitty\\split.core\\entities\\member.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{C09EA1DA-3E9B-45C4-BBCA-04DA64345720}|Split.Core\\Split.Core.csproj|solutionrelative:split.core\\entities\\member.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C09EA1DA-3E9B-45C4-BBCA-04DA64345720}|Split.Core\\Split.Core.csproj|c:\\users\\administrator\\desktop\\spillty\\splitty\\split.core\\entities\\expenses.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C09EA1DA-3E9B-45C4-BBCA-04DA64345720}|Split.Core\\Split.Core.csproj|solutionrelative:split.core\\entities\\expenses.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{1F63162D-7731-4DF3-AF8F-2B4B333B3927}|Splitty\\Splitty.csproj|c:\\users\\administrator\\desktop\\spillty\\splitty\\splitty\\splitty.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
@@ -106,32 +110,32 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 5,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\Spillty\\Splitty\\Splitty\\Views\\Trip\\Index.cshtml",
-              "RelativeDocumentMoniker": "Splitty\\Views\\Trip\\Index.cshtml",
-              "ToolTip": "C:\\Users\\Administrator\\Desktop\\Spillty\\Splitty\\Splitty\\Views\\Trip\\Index.cshtml",
-              "RelativeToolTip": "Splitty\\Views\\Trip\\Index.cshtml",
-              "ViewState": "AgIAAGYAAAAAAAAAAAAAAAwAAAAeAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-07-13T19:21:35.092Z",
+              "DocumentIndex": 0,
+              "Title": "20260803083839_linkReciptImageToExpense.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\Spillty\\Splitty\\Split.DAL\\Migrations\\20260803083839_linkReciptImageToExpense.cs",
+              "RelativeDocumentMoniker": "Split.DAL\\Migrations\\20260803083839_linkReciptImageToExpense.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\Spillty\\Splitty\\Split.DAL\\Migrations\\20260803083839_linkReciptImageToExpense.cs",
+              "RelativeToolTip": "Split.DAL\\Migrations\\20260803083839_linkReciptImageToExpense.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-03T08:38:41.374Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "trip-details.js",
-              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\Spillty\\Splitty\\Splitty\\wwwroot\\js\\trip-details.js",
-              "RelativeDocumentMoniker": "Splitty\\wwwroot\\js\\trip-details.js",
-              "ToolTip": "C:\\Users\\Administrator\\Desktop\\Spillty\\Splitty\\Splitty\\wwwroot\\js\\trip-details.js",
-              "RelativeToolTip": "Splitty\\wwwroot\\js\\trip-details.js",
-              "ViewState": "AgIAABsAAAAAAAAAAAAowAsAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
-              "WhenOpened": "2026-07-15T10:36:42.495Z",
+              "Title": "TripService.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\Spillty\\Splitty\\Split.DLL\\Services\\TripService.cs",
+              "RelativeDocumentMoniker": "Split.DLL\\Services\\TripService.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\Spillty\\Splitty\\Split.DLL\\Services\\TripService.cs",
+              "RelativeToolTip": "Split.DLL\\Services\\TripService.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAowB0AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-13T19:21:35.097Z",
               "EditorCaption": ""
             },
             {
@@ -142,51 +146,116 @@
               "RelativeDocumentMoniker": "Splitty\\Views\\Trip\\Details.cshtml",
               "ToolTip": "C:\\Users\\Administrator\\Desktop\\Spillty\\Splitty\\Splitty\\Views\\Trip\\Details.cshtml",
               "RelativeToolTip": "Splitty\\Views\\Trip\\Details.cshtml",
-              "ViewState": "AgIAADIBAAAAAAAAAAAqwEEBAAB9AAAAAAAAAA==",
+              "ViewState": "AgIAAHEBAAAAAAAAAAAswIABAAAqAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2026-07-15T08:44:34.337Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 2,
               "Title": "TripController.cs",
               "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\Spillty\\Splitty\\Splitty\\Controllers\\TripController.cs",
               "RelativeDocumentMoniker": "Splitty\\Controllers\\TripController.cs",
               "ToolTip": "C:\\Users\\Administrator\\Desktop\\Spillty\\Splitty\\Splitty\\Controllers\\TripController.cs",
               "RelativeToolTip": "Splitty\\Controllers\\TripController.cs",
-              "ViewState": "AgIAAH0AAAAAAAAAAAAqwI8AAAArAAAAAAAAAA==",
+              "ViewState": "AgIAAIkAAAAAAAAAAAAqwJEAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-13T19:21:35.095Z"
+              "WhenOpened": "2026-07-13T19:21:35.095Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Expenses.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\Spillty\\Splitty\\Split.Core\\Entities\\Expenses.cs",
+              "RelativeDocumentMoniker": "Split.Core\\Entities\\Expenses.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\Spillty\\Splitty\\Split.Core\\Entities\\Expenses.cs",
+              "RelativeToolTip": "Split.Core\\Entities\\Expenses.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAA9wBEAAABQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-13T19:21:35.083Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 5,
-              "Title": "TripService.cs",
-              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\Spillty\\Splitty\\Split.DLL\\Services\\TripService.cs",
-              "RelativeDocumentMoniker": "Split.DLL\\Services\\TripService.cs",
-              "ToolTip": "C:\\Users\\Administrator\\Desktop\\Spillty\\Splitty\\Split.DLL\\Services\\TripService.cs",
-              "RelativeToolTip": "Split.DLL\\Services\\TripService.cs",
-              "ViewState": "AgIAAI8AAAAAAAAAAAAiwKQAAAAjAAAAAAAAAA==",
+              "Title": "ReciptImage.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\Spillty\\Splitty\\Split.Core\\Entities\\ReciptImage.cs",
+              "RelativeDocumentMoniker": "Split.Core\\Entities\\ReciptImage.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\Spillty\\Splitty\\Split.Core\\Entities\\ReciptImage.cs",
+              "RelativeToolTip": "Split.Core\\Entities\\ReciptImage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAwwA0AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-13T19:21:35.097Z"
+              "WhenOpened": "2026-07-25T21:21:17.969Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 6,
               "Title": "ITripService.cs",
               "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\Spillty\\Splitty\\Split.DLL\\Interfaces\\ITripService.cs",
               "RelativeDocumentMoniker": "Split.DLL\\Interfaces\\ITripService.cs",
               "ToolTip": "C:\\Users\\Administrator\\Desktop\\Spillty\\Splitty\\Split.DLL\\Interfaces\\ITripService.cs",
               "RelativeToolTip": "Split.DLL\\Interfaces\\ITripService.cs",
-              "ViewState": "AgIAAAwAAAAAAAAAAAAAABgAAAA4AAAAAAAAAA==",
+              "ViewState": "AgIAABAAAAAAAAAAAAAgwBgAAAA1AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-07-13T19:21:35.274Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 23,
+              "DocumentIndex": 7,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\Spillty\\Splitty\\Split.DAL\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Split.DAL\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\Spillty\\Splitty\\Split.DAL\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Split.DAL\\ApplicationDbContext.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAAuwEEAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-13T19:21:35.085Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Trip.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\Spillty\\Splitty\\Split.Core\\Entities\\Trip.cs",
+              "RelativeDocumentMoniker": "Split.Core\\Entities\\Trip.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\Spillty\\Splitty\\Split.Core\\Entities\\Trip.cs",
+              "RelativeToolTip": "Split.Core\\Entities\\Trip.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAIAwwA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-13T19:21:35.088Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\Spillty\\Splitty\\Splitty\\Views\\Trip\\Index.cshtml",
+              "RelativeDocumentMoniker": "Splitty\\Views\\Trip\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\Spillty\\Splitty\\Splitty\\Views\\Trip\\Index.cshtml",
+              "RelativeToolTip": "Splitty\\Views\\Trip\\Index.cshtml",
+              "ViewState": "AgIAAGYAAAAAAAAAAAAAAAwAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-07-13T19:21:35.092Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "trip-details.js",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\Spillty\\Splitty\\Splitty\\wwwroot\\js\\trip-details.js",
+              "RelativeDocumentMoniker": "Splitty\\wwwroot\\js\\trip-details.js",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\Spillty\\Splitty\\Splitty\\wwwroot\\js\\trip-details.js",
+              "RelativeToolTip": "Splitty\\wwwroot\\js\\trip-details.js",
+              "ViewState": "AgIAABsAAAAAAAAAAAAowAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-07-15T10:36:42.495Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
               "Title": "20260725213435_AddReciptImages.cs",
               "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\Spillty\\Splitty\\Split.DAL\\Migrations\\20260725213435_AddReciptImages.cs",
               "RelativeDocumentMoniker": "Split.DAL\\Migrations\\20260725213435_AddReciptImages.cs",
@@ -198,43 +267,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "Trip.cs",
-              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\Spillty\\Splitty\\Split.Core\\Entities\\Trip.cs",
-              "RelativeDocumentMoniker": "Split.Core\\Entities\\Trip.cs",
-              "ToolTip": "C:\\Users\\Administrator\\Desktop\\Spillty\\Splitty\\Split.Core\\Entities\\Trip.cs",
-              "RelativeToolTip": "Split.Core\\Entities\\Trip.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAIAwwA4AAABXAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-13T19:21:35.088Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "ApplicationDbContext.cs",
-              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\Spillty\\Splitty\\Split.DAL\\ApplicationDbContext.cs",
-              "RelativeDocumentMoniker": "Split.DAL\\ApplicationDbContext.cs",
-              "ToolTip": "C:\\Users\\Administrator\\Desktop\\Spillty\\Splitty\\Split.DAL\\ApplicationDbContext.cs",
-              "RelativeToolTip": "Split.DAL\\ApplicationDbContext.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAABIAAAA2AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-13T19:21:35.085Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "ReciptImage.cs",
-              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\Spillty\\Splitty\\Split.Core\\Entities\\ReciptImage.cs",
-              "RelativeDocumentMoniker": "Split.Core\\Entities\\ReciptImage.cs",
-              "ToolTip": "C:\\Users\\Administrator\\Desktop\\Spillty\\Splitty\\Split.Core\\Entities\\ReciptImage.cs",
-              "RelativeToolTip": "Split.Core\\Entities\\ReciptImage.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAwwA8AAAAnAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-25T21:21:17.969Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 14,
               "Title": "DebtSettelment.cs",
               "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\Spillty\\Splitty\\Split.Core\\DTOs\\DebtSettelment.cs",
               "RelativeDocumentMoniker": "Split.Core\\DTOs\\DebtSettelment.cs",
@@ -246,7 +279,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 11,
               "Title": "_Layout.cshtml",
               "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\Spillty\\Splitty\\Splitty\\Views\\Shared\\_Layout.cshtml",
               "RelativeDocumentMoniker": "Splitty\\Views\\Shared\\_Layout.cshtml",
@@ -258,7 +291,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 12,
               "Title": "IEmailService.cs",
               "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\Spillty\\Splitty\\Split.DLL\\Interfaces\\IEmailService.cs",
               "RelativeDocumentMoniker": "Split.DLL\\Interfaces\\IEmailService.cs",
@@ -270,7 +303,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 13,
               "Title": "EmailService.cs",
               "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\Spillty\\Splitty\\Split.DLL\\Services\\EmailService.cs",
               "RelativeDocumentMoniker": "Split.DLL\\Services\\EmailService.cs",
@@ -282,7 +315,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 15,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\Spillty\\Splitty\\Splitty\\Program.cs",
               "RelativeDocumentMoniker": "Splitty\\Program.cs",
@@ -294,7 +327,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 16,
               "Title": "appsettings.json",
               "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\Spillty\\Splitty\\Splitty\\appsettings.json",
               "RelativeDocumentMoniker": "Splitty\\appsettings.json",
@@ -306,19 +339,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
-              "Title": "Expenses.cs",
-              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\Spillty\\Splitty\\Split.Core\\Entities\\Expenses.cs",
-              "RelativeDocumentMoniker": "Split.Core\\Entities\\Expenses.cs",
-              "ToolTip": "C:\\Users\\Administrator\\Desktop\\Spillty\\Splitty\\Split.Core\\Entities\\Expenses.cs",
-              "RelativeToolTip": "Split.Core\\Entities\\Expenses.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAowAsAAAAqAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-13T19:21:35.083Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 17,
               "Title": "Member.cs",
               "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\Spillty\\Splitty\\Split.Core\\Entities\\Member.cs",
               "RelativeDocumentMoniker": "Split.Core\\Entities\\Member.cs",
@@ -330,7 +351,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
+              "DocumentIndex": 18,
               "Title": "Splitty.csproj",
               "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\Spillty\\Splitty\\Splitty\\Splitty.csproj",
               "RelativeDocumentMoniker": "Splitty\\Splitty.csproj",
@@ -342,7 +363,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 18,
+              "DocumentIndex": 19,
               "Title": "ExpenseShare.cs",
               "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\Spillty\\Splitty\\Split.Core\\Entities\\ExpenseShare.cs",
               "RelativeDocumentMoniker": "Split.Core\\Entities\\ExpenseShare.cs",
@@ -354,7 +375,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 19,
+              "DocumentIndex": 20,
               "Title": "Split.BLL.csproj",
               "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\Spillty\\Splitty\\Split.DLL\\Split.BLL.csproj",
               "RelativeDocumentMoniker": "Split.DLL\\Split.BLL.csproj",
@@ -366,7 +387,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 22,
+              "DocumentIndex": 23,
               "Title": "20260714140552_AddExpenseJunction.cs",
               "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\Spillty\\Splitty\\Split.DAL\\Migrations\\20260714140552_AddExpenseJunction.cs",
               "RelativeDocumentMoniker": "Split.DAL\\Migrations\\20260714140552_AddExpenseJunction.cs",
@@ -378,7 +399,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 20,
+              "DocumentIndex": 21,
               "Title": "site.js",
               "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\Spillty\\Splitty\\Splitty\\wwwroot\\js\\site.js",
               "RelativeDocumentMoniker": "Splitty\\wwwroot\\js\\site.js",
@@ -390,7 +411,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 21,
+              "DocumentIndex": 22,
               "Title": "Split.Core.csproj",
               "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\Spillty\\Splitty\\Split.Core\\Split.Core.csproj",
               "RelativeDocumentMoniker": "Split.Core\\Split.Core.csproj",

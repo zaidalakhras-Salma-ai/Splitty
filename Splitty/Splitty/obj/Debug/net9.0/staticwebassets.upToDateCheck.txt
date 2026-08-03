@@ -125,5 +125,3 @@ wwwroot\lib\jquery\dist\jquery.min.map
 wwwroot\lib\jquery\dist\jquery.slim.js
 wwwroot\lib\jquery\dist\jquery.slim.min.js
 wwwroot\lib\jquery\dist\jquery.slim.min.map
-wwwroot\uploads\receipts\964f4e0b-e9db-4140-b515-00b3630747a3.jfif
-wwwroot\uploads\receipts\ba4c5e1a-42f6-42f7-9b85-6395d50f1619.jfif

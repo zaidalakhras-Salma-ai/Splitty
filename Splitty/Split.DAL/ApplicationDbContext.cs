@@ -58,6 +58,12 @@ namespace Split.DAL
                 .WithMany(m => m.ExpenseShares)
                 .HasForeignKey(es => es.MemberId)
                 .OnDelete(DeleteBehavior.Restrict);
+
+            modelBuilder.Entity<Expenses>()
+                .HasMany(e => e.Images)
+                .WithOne(i => i.Expense)
+                .HasForeignKey(i => i.ExpenseId)
+                .OnDelete(DeleteBehavior.Cascade);
         }
     }
 }

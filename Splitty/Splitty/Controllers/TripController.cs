@@ -113,7 +113,7 @@ namespace Splitty.Controllers
 
 
         [HttpPost]
-        public async Task<IActionResult> UploadReceipt(int tripId, IFormFile receiptImage)
+        public async Task<IActionResult> UploadReceipt(int tripId, int expenseId, IFormFile receiptImage)
         {
             if (receiptImage != null && receiptImage.Length > 0)
             {
@@ -141,7 +141,7 @@ namespace Splitty.Controllers
 
                 // Save the relative URL to the database
                 string databasePath = $"/uploads/receipts/{uniqueFileName}";
-                _tripService.AddReciptImage(tripId, databasePath);
+                _tripService.AddReciptImage(tripId, expenseId , databasePath);
             }
 
             return RedirectToAction("Details", new { id = tripId });

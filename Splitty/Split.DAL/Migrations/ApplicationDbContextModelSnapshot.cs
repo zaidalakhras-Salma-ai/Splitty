@@ -105,16 +105,16 @@ namespace Split.DAL.Migrations
 
                     SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
 
+                    b.Property<int>("ExpenseId")
+                        .HasColumnType("int");
+
                     b.Property<string>("ImagePath")
                         .IsRequired()
                         .HasColumnType("nvarchar(max)");
 
-                    b.Property<int>("TripId")
-                        .HasColumnType("int");
-
                     b.HasKey("Id");
 
-                    b.HasIndex("TripId");
+                    b.HasIndex("ExpenseId");
 
                     b.ToTable("Images");
                 });
@@ -186,17 +186,19 @@ namespace Split.DAL.Migrations
 
             modelBuilder.Entity("Split.Core.Entities.ReciptImage", b =>
                 {
-                    b.HasOne("Split.Core.Entities.Trip", "Trip")
+                    b.HasOne("Split.Core.Entities.Expenses", "Expense")
                         .WithMany("Images")
-                        .HasForeignKey("TripId")
+                        .HasForeignKey("ExpenseId")
                         .OnDelete(DeleteBehavior.Cascade)
                         .IsRequired();
 
-                    b.Navigation("Trip");
+                    b.Navigation("Expense");
                 });
 
             modelBuilder.Entity("Split.Core.Entities.Expenses", b =>
                 {
+                    b.Navigation("Images");
+
                     b.Navigation("Shares");
                 });
 
@@ -210,8 +212,6 @@ namespace Split.DAL.Migrations
             modelBuilder.Entity("Split.Core.Entities.Trip", b =>
                 {
                     b.Navigation("Expense");
-
-                    b.Navigation("Images");
 
                     b.Navigation("Members");
                 });
