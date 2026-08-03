@@ -12,7 +12,7 @@ namespace Split.Core.Entities
 
         public string ImagePath { get; set; } = string.Empty;
 
-        public int TripId { get; set; }
-        public Trip? Trip { get; set; }
+        public int ExpenseId { get; set; }
+        public Expenses? Expense { get; set; }
     }
 }

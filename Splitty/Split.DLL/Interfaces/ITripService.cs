@@ -22,7 +22,7 @@ namespace Split.BLL.Interfaces
         public List<DebtSettelment> CalculateOptimizedSettlements(int tripId);
 
         void AddMemberToTrip(int tripId, string memberName);
-        void AddReciptImage(int tripId, string imagePath);
+        void AddReciptImage(int tripId, int expenseId , string imagePath);
 
         //void DeleteTrip(int tripId);
     }

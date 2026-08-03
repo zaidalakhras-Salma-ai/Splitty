@@ -15,7 +15,7 @@ namespace Split.Core.Entities
         public Trip? Trip { get; set; }
         public int MemberId { get; set; }
         public Member? Member { get; set; }  
-
+        public List<ReciptImage> Images { get; set; } = new List<ReciptImage>();
         public List<ExpenseShare> Shares { get; set; } = new List<ExpenseShare>();
     }
 }

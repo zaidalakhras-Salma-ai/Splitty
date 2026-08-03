@@ -31,7 +31,8 @@ namespace Split.BLL.Services
                 .Include(t => t.Members)
                 .Include(t => t.Expense)
                     .ThenInclude(e => e.Shares) // 2. CRUCIAL: Added ThenInclude so the algorithm can see the exact amounts owed
-                .Include(t => t.Images)
+                .Include(t => t.Expense)
+                    .ThenInclude(e => e.Images)
                 .FirstOrDefault(t => t.Id == id);
         }
 
@@ -153,11 +154,11 @@ namespace Split.BLL.Services
 
         }
 
-        public void AddReciptImage(int tripId, string imagePath)
+        public void AddReciptImage(int tripId, int expenseId , string imagePath)
         {
             var newImage = new ReciptImage
             {
-                TripId = tripId,
+                ExpenseId = expenseId,
                 ImagePath = imagePath
             };
 

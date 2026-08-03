@@ -121,58 +121,103 @@
                                 <th>Description</th>
                                 <th>Paid By</th>
                                 <th>Amount</th>
+                                <th>Receipts</th>
+                                <th>Details</th>
                             </tr>
                         </thead>
+
                         <tbody>
                             @foreach (var expense in Model.Expense)
                             {
-                                var payerName = Model.Members.FirstOrDefault(m => m.Id == expense.MemberId)?.Name ?? "Unknown";
+                                var payerName = Model.Members
+                                    .FirstOrDefault(m => m.Id == expense.MemberId)?.Name ?? "Unknown";
 
                                 <tr>
                                     <td class="fw-bold">@expense.Name</td>
+
                                     <td>@payerName</td>
-                                    <td class="text-danger fw-bold">$@expense.Amount.ToString("0.00")</td>
+
+                                    <td class="text-danger fw-bold">
+                                        $@expense.Amount.ToString("0.00")
+                                    </td>
+
+                                    <td>
+                                        @if (expense.Images.Any())
+                                        {
+                                            @foreach (var image in expense.Images)
+                                            {
+                                                <a href="@image.ImagePath"
+                                                   target="_blank"
+                                                   class="me-1">
+
+                                                    <img src="@image.ImagePath"
+                                                         alt="Receipt for @expense.Name"
+                                                         class="rounded border"
+                                                         style="width: 50px; height: 50px; object-fit: cover;" />
+                                                </a>
+                                            }
+                                        }
+                                        else
+                                        {
+                                            <span class="text-muted me-2">No receipt</span>
+                                        }
+                                        <button type="button"
+                                                class="btn btn-sm btn-outline-primary rounded-pill"
+                                                data-bs-toggle="modal"
+                                                data-bs-target="#uploadReceiptModal"
+                                                data-expense-id="@expense.Id">
+                                            Upload
+                                        </button>
+                                    </td>
+
+                                    <td>
+                                        <button type="button"
+                                                class="btn btn-sm btn-outline-secondary rounded-pill"
+                                                data-bs-toggle="modal"
+                                                data-bs-target="#expenseDetailsModal-@expense.Id">
+                                            Details
+                                        </button>
+                                    </td>
                                 </tr>
+
+                                <div class="modal fade" id="expenseDetailsModal-@expense.Id" tabindex="-1" aria-hidden="true" style="background: rgba(0,0,0,0.5);">
+                                    <div class="modal-dialog modal-dialog-centered">
+                                        <div class="modal-content border-0 rounded-4 shadow-lg">
+                                            <div class="modal-header border-0 px-4 pt-4">
+                                                <h5 class="modal-title fw-bold">@expense.Name</h5>
+                                                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                                            </div>
+                                            <div class="modal-body p-4">
+                                                <p class="mb-3">
+                                                    <strong>@payerName</strong> paid
+                                                    <strong class="text-danger">$@expense.Amount.ToString("0.00")</strong>
+                                                </p>
+                                                <h6 class="fw-bold mb-2">Split Breakdown</h6>
+                                                <ul class="list-group list-group-flush rounded border">
+                                                    @foreach (var share in expense.Shares)
+                                                    {
+                                                        var memberName = Model.Members
+                                                            .FirstOrDefault(m => m.Id == share.MemberId)?.Name ?? "Unknown";
+
+                                                        <li class="list-group-item d-flex justify-content-between align-items-center bg-white">
+                                                            <span>@memberName</span>
+                                                            <span class="fw-bold">$@share.OwnedAmount.ToString("0.00")</span>
+                                                        </li>
+                                                    }
+                                                </ul>
+                                            </div>
+                                            <div class="modal-footer border-0 p-4 bg-light rounded-bottom-4">
+                                                <button type="button" class="btn btn-secondary rounded-pill px-4" data-bs-dismiss="modal">Close</button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
                             }
                         </tbody>
                     </table>
                 </div>
             }
         </div>
-    </div>
-</div>
-
-<div class="card border-0 shadow-sm rounded-4 mb-5">
-    <div class="card-body p-4">
-        <div class="d-flex justify-content-between align-items-center mb-4">
-            <h4 class="fw-bold mb-0">Receipt Gallery</h4>
-            <button class="btn btn-outline-primary btn-sm rounded-pill px-3" data-bs-toggle="modal" data-bs-target="#uploadReceiptModal">
-                📷 Upload Photo
-            </button>
-        </div>
-
-        @if (Model.Images == null || !Model.Images.Any())
-        {
-            <div class="text-center py-4 text-muted">
-                <p class="mb-0 fs-5">No receipts uploaded yet.</p>
-            </div>
-        }
-        else
-        {
-            <div class="row row-cols-2 row-cols-md-4 g-3">
-                @foreach (var image in Model.Images)
-                {
-                    <div class="col">
-                        <div class="card border-0 shadow-sm h-100 overflow-hidden rounded-3">
-                            <!-- Click to open full size in new tab -->
-                            <a href="@image.ImagePath" target="_blank">
-                                <img src="@image.ImagePath" class="img-fluid w-100" style="object-fit: cover; height: 150px;" alt="Receipt">
-                            </a>
-                        </div>
-                    </div>
-                }
-            </div>
-        }
     </div>
 </div>
 
@@ -186,7 +231,7 @@
             </div>
 
             <!-- Removed old onclick submit methods, relying on standard form submission -->
-            <form action="/Trip/AddExpense/@Model.Id" method="POST">
+            <form id="expenseForm" action="/Trip/AddExpense/@Model.Id" method="POST">
                 <div class="modal-body p-4">
 
                     <div class="mb-3">
@@ -206,8 +251,29 @@
                         </select>
                     </div>
 
-                    <!-- EXACT AMOUNTS INPUTS -->
+                    <!-- TOTAL AMOUNT -->
                     <div class="mb-3">
+                        <label class="form-label fw-bold">Total Amount</label>
+                        <div class="input-group">
+                            <span class="input-group-text bg-white">$</span>
+                            <input type="number" step="0.01" min="0.01" id="totalAmount" class="form-control bg-light" placeholder="0.00" required />
+                        </div>
+                    </div>
+
+                    <!-- SPLIT TYPE -->
+                    <div class="mb-3">
+                        <label class="form-label fw-bold d-block">How should this be split?</label>
+                        <div class="btn-group w-100" role="group">
+                            <input type="radio" class="btn-check" name="splitType" id="splitEqual" value="equal" checked>
+                            <label class="btn btn-outline-success" for="splitEqual">Split Equally</label>
+
+                            <input type="radio" class="btn-check" name="splitType" id="splitCustom" value="custom">
+                            <label class="btn btn-outline-success" for="splitCustom">Enter Amount for Everyone</label>
+                        </div>
+                    </div>
+
+                    <!-- EXACT AMOUNTS INPUTS -->
+                    <div class="mb-3 d-none" id="customAmountsSection">
                         <label class="form-label fw-bold">Who bought what? (Enter exact amounts)</label>
                         <div class="p-3 bg-light rounded border">
                             @foreach (var member in Model.Members)
@@ -311,7 +377,20 @@
                 <div class="modal-body p-4">
 
                     <input type="hidden" name="tripId" value="@Model.Id" />
+                    <div class="mb-3">
+                        <label class="form-label fw-bold">Which expense is this receipt for?</label>
+                    <select name="expenseId" class="form-select bg-light" required>
+                        <option value="">Select an Expense</option>
 
+                        @foreach (var expense in Model.Expense)
+                            {
+                                <option value="@expense.Id">
+                                    @expense.Name - $@expense.Amount.ToString("")
+
+                                </option>
+                            }
+                        </select>
+                        </div>
                     <div class="mb-3">
                         <label class="form-label fw-bold">Select Image</label>
                         <input type="file" name="receiptImage" class="form-control bg-light" accept="image/*" required />

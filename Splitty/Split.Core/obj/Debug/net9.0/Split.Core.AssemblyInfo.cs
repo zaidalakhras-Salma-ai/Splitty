@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Split.Core")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+35b325b5f9a0502c2470bf7456bab80eb14a821b")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+646b959a56992cfa5bb6d2bfc3c78aafdafb8305")]
 [assembly: System.Reflection.AssemblyProductAttribute("Split.Core")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Split.Core")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
